@@ -78,8 +78,21 @@
   .hero h1{font-weight:700;font-size:clamp(88px,24vw,260px);line-height:.82;letter-spacing:-.045em;color:var(--bone)}
   .hero .meaning{margin-top:16px;font-size:15px;color:#cfc5ba}
   .hero .meaning b{font-family:var(--arabic);font-weight:400;color:var(--bone)}
+  .hero .meta .sep{display:none}
   .hero .meta{position:absolute;left:var(--pad);top:90px;z-index:3;color:#cfc5ba;line-height:2}
   .scroll{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:1px;height:46px;background:linear-gradient(var(--bone),transparent);z-index:3}
+  /* phones: photo first, then name and stats on the dark background */
+  @media(max-width:899px){
+    .hero{display:flex;flex-direction:column;min-height:0;padding-bottom:48px}
+    .hero .pillar{order:1;height:auto;aspect-ratio:4/5;max-height:72svh;margin:64px var(--pad) 0}
+    .hero .name{order:2;position:static;margin:28px var(--pad) 0}
+    .hero h1{font-size:clamp(72px,24vw,120px)}
+    .hero .meta{order:3;position:static;margin:18px var(--pad) 0;line-height:1.6;color:#a3968a}
+    .hero .meta br{display:none}
+    .hero .meta .sep{display:inline;margin:0 8px;opacity:.6}
+    .hero .ar,.scroll{display:none}
+    nav .links{gap:14px}
+  }
   @media(min-width:900px){
     .hero{grid-template-columns:1fr 1fr}
     .hero .pillar{grid-column:2;height:calc(100svh - 120px);margin:80px var(--pad) 40px 0}
@@ -208,7 +221,7 @@
 
 <!-- HERO -->
 <header class="hero">
-  <p class="meta caps">Model<br>Morocco<br>184 cm</p>
+  <p class="meta caps">Model<br><span class="sep" aria-hidden="true">·</span>Morocco<br><span class="sep" aria-hidden="true">·</span>184 cm</p>
   <div class="pillar"><img src="img/imad-headshot-bw-studio.jpg" alt="Imad, black and white studio portrait by Tanguy Besnier"></div>
   <div class="ar" aria-hidden="true">عماد</div>
   <div class="name">
