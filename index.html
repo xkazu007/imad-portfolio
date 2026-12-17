@@ -3,113 +3,200 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Imad · Model · Morocco</title>
-<meta name="description" content="Imad, male model based in Morocco. Selected work, measurements and booking.">
-<meta property="og:title" content="Imad · Model · Morocco">
-<meta property="og:description" content="Selected work, measurements and booking.">
-<meta property="og:image" content="img/imad-headshot-bw-studio.jpg">
+<title>Imad · عماد · Model, Morocco</title>
+<meta name="description" content="Imad, model from Morocco. Clay, sky and silhouette: selected work, comp card and booking.">
+<meta property="og:title" content="Imad · عماد · Model, Morocco">
+<meta property="og:description" content="Clay, sky and silhouette. Selected work, comp card and booking.">
+<!-- Link preview. Social apps need full URLs: replace SITE_URL below with the live address, e.g. https://imad.example.com -->
+<meta property="og:site_name" content="Imad · عماد">
 <meta property="og:type" content="profile">
-<meta name="theme-color" content="#0e0e0e">
+<meta property="og:url" content="SITE_URL/">
+<meta property="og:image" content="SITE_URL/img/og-imad.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Imad, model from Morocco. Black and white portrait beside his name in Latin and Arabic on terracotta.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Imad · عماد · Model, Morocco">
+<meta name="twitter:description" content="Clay, sky and silhouette. Selected work, comp card and booking.">
+<meta name="twitter:image" content="SITE_URL/img/og-imad.jpg">
+<link rel="icon" type="image/png" href="img/favicon.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="theme-color" content="#16110f">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Inter:wght@400;500&family=Reem+Kufi:wght@400;600&display=swap" rel="stylesheet">
 <style>
+  /*
+    IMAD identity
+    Imad (عماد) is Arabic for "pillar". Three chapters come straight from his photos:
+      Clay       terracotta walls of the Res Ipsa and Born to Run shoots
+      Sky        desert blue, Tetouan coast, the campaign by the sea
+      Silhouette the black and white studio work
+    The pillar is the graphic motif: tall vertical frames, thin vertical rules,
+    and the Arabic name standing upright.
+  */
   *{box-sizing:border-box;margin:0;padding:0}
   :root{
-    --ink:#0e0e0e;--paper:#f3f0eb;--muted:#6b665f;--line:#0e0e0e;
-    --serif:"Didot","Bodoni 72","Bodoni MT","Playfair Display",Georgia,serif;
-    --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+    --ink:#16110f; --clay:#8a4a33; --clay-deep:#5e2f20; --ochre:#c56938;
+    --sand:#efe4d6; --sky:#9dc5dd; --sky-deep:#2b4a63; --bone:#f7f3ee;
+    --serif:"Cormorant Garamond","Didot","Bodoni 72",Georgia,serif;
+    --sans:"Inter","Helvetica Neue",Helvetica,Arial,sans-serif;
+    --arabic:"Reem Kufi","Geeza Pro","Noto Kufi Arabic",sans-serif;
+    --pad:clamp(20px,5vw,72px);
   }
   html{scroll-behavior:smooth}
-  body{font-family:var(--sans);background:var(--paper);color:var(--ink);-webkit-font-smoothing:antialiased}
+  body{background:var(--ink);color:var(--bone);font-family:var(--sans);-webkit-font-smoothing:antialiased;overflow-x:hidden}
   img{display:block;width:100%;height:100%;object-fit:cover}
-  a{color:inherit}
-  .caps{font-size:11px;letter-spacing:.3em;text-transform:uppercase}
+  a{color:inherit;text-decoration:none}
+  .caps{font-size:11px;font-weight:500;letter-spacing:.32em;text-transform:uppercase}
+  .serif{font-family:var(--serif);font-weight:300}
+  .tbc{opacity:.45}
 
-  nav{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;
-      padding:18px 22px;color:#fff;mix-blend-mode:difference}
-  nav .links{display:flex;gap:22px}
-  nav a{text-decoration:none}
+  /* film grain over everything, very light */
+  body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:90;opacity:.07;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 
-  .hero{display:grid;grid-template-columns:1fr;min-height:100svh;background:var(--ink);color:var(--paper)}
-  .hero-img{position:relative;height:78svh;min-height:480px;overflow:hidden}
-  .hero-img img{object-position:center 20%}
-  .hero-copy{display:flex;flex-direction:column;justify-content:flex-end;padding:28px 22px 40px}
-  .hero-copy .caps{color:#b9b3aa}
-  h1{font-family:var(--serif);font-weight:400;font-size:clamp(84px,24vw,230px);line-height:.85;letter-spacing:.02em;margin:10px 0 26px}
-  .quick{display:grid;grid-template-columns:repeat(3,auto);gap:6px 28px;justify-content:start;margin-bottom:30px}
-  .quick dt{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#8d877e}
-  .quick dd{font-family:var(--serif);font-size:22px}
-  .ctas{display:flex;gap:12px;flex-wrap:wrap}
-  .btn{display:inline-block;padding:14px 22px;border:1px solid currentColor;text-decoration:none;font-size:11px;
-       letter-spacing:.3em;text-transform:uppercase;background:none;color:inherit;cursor:pointer;font-family:var(--sans)}
-  .btn.solid{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+  /* nav */
+  nav{position:fixed;inset:0 0 auto 0;z-index:40;display:flex;justify-content:space-between;align-items:center;
+      padding:20px var(--pad);mix-blend-mode:difference;color:#fff}
+  nav .links{display:flex;gap:clamp(14px,3vw,30px)}
+  nav .mark{font-family:var(--arabic);font-size:20px;letter-spacing:0}
 
-  section{padding:80px 22px;max-width:1240px;margin:0 auto}
-  .label{color:var(--muted);margin-bottom:22px}
-  h2{font-family:var(--serif);font-weight:400;font-size:clamp(36px,7vw,68px);line-height:1.04}
+  /* reveal on scroll */
+  .rv{opacity:0;transform:translateY(28px);transition:opacity 1s ease,transform 1s cubic-bezier(.2,.7,.2,1)}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
 
-  .stats{display:grid;grid-template-columns:repeat(2,1fr);border-top:1px solid var(--line);margin-top:34px}
-  .stat{padding:20px 16px 18px 0;border-bottom:1px solid var(--line)}
-  .stat dt{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
-  .stat dd{font-family:var(--serif);font-size:28px}
-  .stat small{font-family:var(--sans);font-size:12px;color:var(--muted);margin-left:6px}
-  .tbc{color:#a9a298}
-
-  .gallery{display:grid;grid-template-columns:1fr;gap:14px;margin-top:40px}
-  @media(min-width:560px) and (max-width:819px){.work-gallery{grid-template-columns:1fr 1fr}}
-  .gallery figure{position:relative;overflow:hidden;background:#ddd;cursor:zoom-in;aspect-ratio:3/4}
-  .gallery figure img{transition:transform .6s ease}
-  .gallery figure:hover img{transform:scale(1.03)}
-  .gallery figcaption{position:absolute;left:12px;bottom:12px;color:#fff;font-size:10px;letter-spacing:.28em;
-       text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.5)}
-
-  .work-gallery figure{aspect-ratio:3/4}
-  @media(min-width:820px){.work-gallery{grid-template-columns:repeat(3,1fr)}.work-gallery figure:nth-child(n){grid-column:auto;aspect-ratio:3/4}}
-  .about{display:grid;gap:30px}
-  .about p{font-size:18px;line-height:1.7;color:#2a2724;max-width:56ch}
-  .about p + p{margin-top:18px}
-  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-  .tags span{border:1px solid var(--line);padding:9px 14px;font-size:10px;letter-spacing:.26em;text-transform:uppercase}
-
-  .booking{background:var(--ink);color:var(--paper)}
-  .booking .label{color:#8d877e}
-  .contact{margin-top:40px;border-top:1px solid #333}
-  .contact a,.contact div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:22px 0;
-       border-bottom:1px solid #333;text-decoration:none}
-  .contact span:first-child{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#8d877e}
-  .contact span:last-child{font-family:var(--serif);font-size:clamp(20px,4.4vw,34px);text-align:right;word-break:break-word}
-  .contact a:hover span:last-child{text-decoration:underline;text-underline-offset:6px}
-  .booking .tbc{color:#6d675f}
-  footer{background:var(--ink);color:#6d675f;padding:0 22px 34px;text-align:center}
-
-  .lb{position:fixed;inset:0;z-index:50;background:rgba(10,10,10,.94);display:none;align-items:center;justify-content:center;padding:24px}
-  .lb.open{display:flex}
-  .lb img{width:auto;height:auto;max-width:100%;max-height:92vh;object-fit:contain}
-  .lb button{position:absolute;top:16px;right:18px;background:none;border:0;color:#fff;font-size:11px;letter-spacing:.3em;
-       text-transform:uppercase;cursor:pointer;font-family:var(--sans)}
-
-  @media(min-width:820px){
-    nav{padding:24px 40px}
-    .hero{grid-template-columns:1.05fr 1fr}
-    .hero-img{height:100svh}
-    .hero-copy{padding:60px 56px}
-    section{padding:120px 40px}
-    .stats{grid-template-columns:repeat(4,1fr)}
-    .gallery{grid-template-columns:repeat(12,1fr);gap:18px}
-    .gallery figure:nth-child(1){grid-column:1/8;aspect-ratio:4/5}
-    .gallery figure:nth-child(2){grid-column:8/13;aspect-ratio:auto}
-    .gallery figure:nth-child(3){grid-column:1/6;aspect-ratio:4/5}
-    .gallery figure:nth-child(4){grid-column:6/13;aspect-ratio:auto}
-    .about{grid-template-columns:1fr 1.2fr;align-items:start}
+  /* ---------- HERO: the pillar ---------- */
+  .hero{position:relative;min-height:100svh;display:grid;grid-template-columns:1fr;background:var(--ink);overflow:hidden}
+  .hero .pillar{position:relative;height:88svh;margin:0 var(--pad);margin-top:70px;overflow:hidden}
+  .hero .pillar img{object-position:center 18%;filter:grayscale(1) contrast(1.08)}
+  .hero .ar{position:absolute;right:calc(var(--pad) - 6px);top:80px;writing-mode:vertical-rl;font-family:var(--arabic);
+      font-weight:600;font-size:clamp(90px,22vw,200px);line-height:1;color:var(--clay);z-index:2;letter-spacing:0;opacity:.95}
+  .hero .name{position:absolute;left:var(--pad);bottom:7svh;z-index:3}
+  .hero h1{font-family:var(--serif);font-weight:300;font-size:clamp(96px,26vw,300px);line-height:.8;letter-spacing:-.02em;color:var(--bone)}
+  .hero .meaning{margin-top:14px;font-family:var(--serif);font-style:italic;font-size:clamp(18px,2.4vw,26px);color:#d9cfc4}
+  .hero .meaning b{font-style:normal;font-weight:400;color:var(--bone)}
+  .hero .meta{position:absolute;left:var(--pad);top:90px;z-index:3;color:#cfc5ba;line-height:2}
+  .scroll{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);width:1px;height:46px;background:linear-gradient(var(--bone),transparent);z-index:3}
+  @media(min-width:900px){
+    .hero{grid-template-columns:1fr 1fr}
+    .hero .pillar{grid-column:2;height:calc(100svh - 120px);margin:80px var(--pad) 40px 0}
+    .hero .ar{right:auto;left:calc(50% - 150px);top:auto;bottom:10svh;font-size:clamp(140px,14vw,230px)}
+    .hero .name{bottom:12svh}
+    .hero h1{font-size:clamp(140px,15vw,250px)}
   }
 
-  /* one-page comp card, used when printing or saving as PDF */
+  /* ---------- marquee of credits ---------- */
+  .ticker{background:var(--clay);color:var(--sand);overflow:hidden;white-space:nowrap;border-block:1px solid rgba(0,0,0,.2)}
+  .ticker div{display:inline-block;padding:16px 0;animation:tick 38s linear infinite}
+  .ticker span{font-family:var(--serif);font-style:italic;font-size:22px;margin:0 22px}
+  .ticker i{font-style:normal;font-family:var(--arabic);font-size:14px;opacity:.6}
+  @keyframes tick{to{transform:translateX(-50%)}}
+  @media (prefers-reduced-motion:reduce){.ticker div{animation:none}}
+
+  /* ---------- chapters ---------- */
+  .chapter{position:relative;padding:clamp(80px,12vw,160px) var(--pad)}
+  .ch-head{display:grid;grid-template-columns:auto 1fr;gap:18px 28px;align-items:end;margin-bottom:clamp(40px,6vw,80px)}
+  .ch-num{font-family:var(--serif);font-weight:300;font-size:clamp(80px,14vw,180px);line-height:.75}
+  .ch-title{font-family:var(--serif);font-weight:300;font-size:clamp(44px,7vw,96px);line-height:.95}
+  .ch-title em{font-style:italic}
+  .ch-note{grid-column:1/-1;max-width:46ch;font-size:15px;line-height:1.7;opacity:.85}
+  .rule{position:absolute;top:0;bottom:0;width:1px;background:currentColor;opacity:.18}
+
+  figure{position:relative;overflow:hidden;cursor:zoom-in}
+  figure img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+  figure:hover img{transform:scale(1.035)}
+  figcaption{position:absolute;left:14px;bottom:12px;right:14px;color:#fff;font-size:10px;font-weight:500;letter-spacing:.26em;
+       text-transform:uppercase;text-shadow:0 1px 10px rgba(0,0,0,.55)}
+
+  /* I — Clay */
+  .clay{background:var(--clay);color:var(--sand)}
+  .clay .ch-num{color:var(--ochre)}
+  .grid-clay{display:grid;grid-template-columns:1fr;gap:16px}
+  .grid-clay figure{aspect-ratio:3/4}
+  @media(min-width:900px){
+    .grid-clay{grid-template-columns:repeat(12,1fr);grid-auto-rows:auto;gap:22px;align-items:start}
+    .grid-clay figure:nth-child(1){grid-column:1/6;aspect-ratio:3/4.2}
+    .grid-clay figure:nth-child(2){grid-column:7/13;margin-top:140px;aspect-ratio:4/5}
+    .grid-clay figure:nth-child(3){grid-column:2/7;margin-top:-60px;aspect-ratio:3/4}
+    .grid-clay figure:nth-child(4){grid-column:8/12;margin-top:40px;aspect-ratio:2/3}
+  }
+
+  /* II — Sky */
+  .sky{background:linear-gradient(180deg,var(--sky) 0%,#cfe2ee 55%,var(--sand) 100%);color:var(--sky-deep)}
+  .sky .ch-num{color:#fff}
+  .grid-sky{display:grid;grid-template-columns:1fr;gap:16px}
+  .grid-sky figure{aspect-ratio:3/4}
+  @media(min-width:900px){
+    .grid-sky{grid-template-columns:1.25fr 1fr 1fr;gap:22px;align-items:end}
+    .grid-sky figure:nth-child(1){aspect-ratio:2/3}
+    .grid-sky figure:nth-child(2){aspect-ratio:3/4;margin-bottom:120px}
+    .grid-sky figure:nth-child(3){aspect-ratio:3/4.4}
+  }
+  .quote{margin-top:clamp(60px,9vw,120px);font-family:var(--serif);font-style:italic;font-weight:300;
+         font-size:clamp(30px,4.6vw,60px);line-height:1.15;max-width:22ch}
+
+  /* III — Silhouette */
+  .sil{background:#000;color:var(--bone);padding:0}
+  .sil-wrap{display:grid;grid-template-columns:1fr;min-height:100svh}
+  .sil-wrap figure{min-height:80svh;cursor:zoom-in}
+  .sil-wrap figure img{filter:contrast(1.1)}
+  .sil-text{display:flex;flex-direction:column;justify-content:center;padding:clamp(60px,8vw,120px) var(--pad)}
+  .sil-text .ar{font-family:var(--arabic);font-size:clamp(60px,9vw,120px);color:#2a2a2a;line-height:1}
+  @media(min-width:900px){.sil-wrap{grid-template-columns:1.2fr 1fr}.sil-wrap figure{min-height:100svh}}
+
+  /* ---------- comp card ---------- */
+  .card{background:var(--sand);color:var(--ink)}
+  .card-inner{display:grid;grid-template-columns:1fr;gap:clamp(30px,5vw,70px);align-items:center}
+  .card-img{aspect-ratio:2/3;max-height:80svh}
+  .stats{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink)}
+  .stat{padding:18px 14px 16px 0;border-bottom:1px solid var(--ink)}
+  .stat dt{font-size:10px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:#7a6c60;margin-bottom:6px}
+  .stat dd{font-family:var(--serif);font-size:32px;font-weight:400}
+  .stat small{font-family:var(--sans);font-size:12px;color:#7a6c60;margin-left:6px}
+  .btn{display:inline-flex;align-items:center;gap:12px;padding:16px 26px;border:1px solid currentColor;font-family:var(--sans);
+       font-size:11px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;background:none;color:inherit;cursor:pointer;
+       transition:background .3s,color .3s}
+  .btn:hover{background:var(--ink);color:var(--sand)}
+  @media(min-width:900px){.card-inner{grid-template-columns:.8fr 1.2fr}}
+
+  /* ---------- credits ---------- */
+  .credits{background:var(--ink);color:var(--bone)}
+  .credit-list{display:grid;grid-template-columns:1fr;border-top:1px solid #3a302b}
+  .credit-list div{display:grid;grid-template-columns:1fr auto;gap:16px;padding:22px 0;border-bottom:1px solid #3a302b;align-items:baseline}
+  .credit-list span:first-child{font-family:var(--serif);font-size:clamp(26px,3.6vw,44px);font-weight:300}
+  .credit-list span:last-child{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#a3968a;text-align:right}
+
+  /* ---------- booking ---------- */
+  .booking{background:var(--clay-deep);color:var(--sand);text-align:center}
+  .booking h2{font-family:var(--serif);font-weight:300;font-size:clamp(54px,10vw,140px);line-height:.9}
+  .booking h2 em{font-style:italic;color:var(--ochre)}
+  .contact{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:50px}
+  .contact a,.contact span.pill{border:1px solid rgba(239,228,214,.45);padding:15px 22px;font-size:11px;font-weight:500;
+       letter-spacing:.26em;text-transform:uppercase;transition:background .3s,color .3s}
+  .contact a:hover{background:var(--sand);color:var(--clay-deep)}
+  .agency{margin-top:40px;font-family:var(--serif);font-style:italic;font-size:22px;opacity:.85}
+  footer{background:var(--clay-deep);color:rgba(239,228,214,.5);text-align:center;padding:0 var(--pad) 30px}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;z-index:100;background:rgba(14,10,9,.96);display:none;align-items:center;justify-content:center;padding:20px}
+  .lb.open{display:flex}
+  .lb img{width:auto;height:auto;max-width:100%;max-height:86vh;object-fit:contain}
+  .lb p{position:absolute;left:0;right:0;bottom:18px;text-align:center;color:#cfc5ba}
+  .lb button{position:absolute;top:16px;right:20px;background:none;border:0;color:#fff;cursor:pointer;font-family:var(--sans)}
+
+  /* printable comp card (A4 landscape) */
   .print-card{display:none}
   @media print{
     @page{size:A4 landscape;margin:10mm}
-    body{background:#fff}
+    body{background:#fff;color:#111}
+    body::after{display:none}
     body > *:not(.print-card){display:none!important}
-    .print-card{display:grid!important;grid-template-columns:1.1fr 1fr 1fr;gap:6mm;height:186mm}
+    .print-card{display:grid!important;grid-template-columns:1.1fr 1fr 1fr;gap:6mm;height:186mm;color:#111}
     .print-card .main{position:relative}
-    .print-card .main h3{position:absolute;left:6mm;bottom:6mm;color:#fff;font-family:var(--serif);font-weight:400;font-size:64pt;line-height:.9}
+    .print-card .main h3{position:absolute;left:6mm;bottom:6mm;color:#fff;font-family:var(--serif);font-weight:300;font-size:66pt;line-height:.85}
+    .print-card .main h3 span{display:block;font-family:var(--arabic);font-size:26pt}
     .print-card .side{display:grid;grid-template-rows:1fr 1fr;gap:6mm;min-height:0}
     .print-card .side img{min-height:0}
     .print-card .info{display:flex;flex-direction:column;justify-content:space-between}
@@ -124,104 +211,133 @@
 
 <!--
   FILL IN BEFORE GOING LIVE
-  Every value with class="tbc" is a placeholder. Search this file for "tbc"
-  and replace with Imad's real details: height, chest, waist, inseam,
-  shoe size, suit size, booking email and WhatsApp number.
-  Hair and eyes were read from the photos.
+  Every value with class="tbc" is a placeholder: height, chest, waist,
+  inseam, shoe size, suit size, booking email and WhatsApp number.
+  Search this file for "tbc". Hair and eyes were read from the photos.
 -->
 
 <nav class="caps">
-  <a href="#">Imad</a>
-  <div class="links"><a href="#work">Work</a><a href="#stats">Stats</a><a href="#booking">Booking</a></div>
+  <a href="#" class="mark" aria-label="Imad, top of page">عماد</a>
+  <div class="links"><a href="#clay">Work</a><a href="#card">Comp card</a><a href="#booking">Booking</a></div>
 </nav>
 
+<!-- HERO -->
 <header class="hero">
-  <div class="hero-img"><img src="img/imad-headshot-bw-studio.jpg" alt="Imad, black and white studio headshot by Tanguy Besnier"></div>
-  <div class="hero-copy">
-    <p class="caps">Male model · Morocco</p>
+  <p class="meta caps">Model<br>Morocco<br>Emporio Models</p>
+  <div class="pillar"><img src="img/imad-headshot-bw-studio.jpg" alt="Imad, black and white studio portrait by Tanguy Besnier"></div>
+  <div class="ar" aria-hidden="true">عماد</div>
+  <div class="name">
     <h1>Imad</h1>
-    <dl class="quick">
-      <div><dt>Height</dt><dd class="tbc">— cm</dd></div>
-      <div><dt>Hair</dt><dd>Black</dd></div>
-      <div><dt>Eyes</dt><dd>Brown</dd></div>
-    </dl>
-    <div class="ctas">
-      <a class="btn solid" href="#booking">Book Imad</a>
-      <button class="btn" type="button" onclick="window.print()">Comp card (PDF)</button>
-    </div>
+    <p class="meaning"><b>عماد</b> · Arabic for <i>pillar</i>.</p>
   </div>
+  <span class="scroll" aria-hidden="true"></span>
 </header>
 
-<section id="work">
-  <p class="label caps">Selected work</p>
-  <h2>Editorial &amp; campaign.</h2>
-  <div class="gallery work-gallery">
-    <figure><img src="img/imad-fulllength-tailored.jpg" alt="Imad full length in a navy blazer in the desert" loading="lazy"><figcaption>Res Ipsa · Lahcen Mellal</figcaption></figure>
-    <figure><img src="img/imad-headshot-editorial.jpg" alt="Imad headshot in a coat and scarf" loading="lazy"><figcaption>Res Ipsa · Lahcen Mellal</figcaption></figure>
-    <figure><img src="img/imad-headshot-bw-studio.jpg" alt="Imad black and white studio headshot" loading="lazy"><figcaption>B&amp;W · Tanguy Besnier</figcaption></figure>
-    <figure><img src="img/imad-fulllength-athletic.jpg" alt="Imad full length in a brown athletic set" loading="lazy"><figcaption>Born to Run · Gustav Johansson</figcaption></figure>
-    <figure><img src="img/imad-athletic-portrait.jpg" alt="Imad half body in a slate athletic top" loading="lazy"><figcaption>Born to Run · Gustav Johansson</figcaption></figure>
-    <figure><img src="img/imad-campaign-tracksuit.jpg" alt="Imad in a light blue tracksuit campaign look" loading="lazy"><figcaption>Family Huncho × Opium Paris × Jumpman</figcaption></figure>
-    <figure><img src="img/imad-outfit-corduroy.jpg" alt="Imad in a navy corduroy jacket" loading="lazy"><figcaption>Res Ipsa · Lahcen Mellal</figcaption></figure>
-    <figure><img src="img/imad-profile-tetouan.jpg" alt="Imad seated in profile in Tetouan" loading="lazy"><figcaption>Tetouan</figcaption></figure>
-    <figure><img src="img/imad-profile-bw.jpg" alt="Imad black and white profile silhouette" loading="lazy"><figcaption>B&amp;W · Tanguy Besnier</figcaption></figure>
+<div class="ticker" aria-hidden="true"><div>
+  <span>Res Ipsa</span><i>✦</i><span>Born to Run</span><i>✦</i><span>Family Huncho × Opium Paris × Jumpman</span><i>✦</i><span>Lahcen Mellal</span><i>✦</i><span>Gustav Johansson</span><i>✦</i><span>Tanguy Besnier</span><i>✦</i>
+  <span>Res Ipsa</span><i>✦</i><span>Born to Run</span><i>✦</i><span>Family Huncho × Opium Paris × Jumpman</span><i>✦</i><span>Lahcen Mellal</span><i>✦</i><span>Gustav Johansson</span><i>✦</i><span>Tanguy Besnier</span><i>✦</i>
+</div></div>
+
+<!-- I · CLAY -->
+<section class="chapter clay" id="clay">
+  <span class="rule" style="left:var(--pad)"></span>
+  <div class="ch-head rv">
+    <span class="ch-num">I</span>
+    <h2 class="ch-title"><em>Clay</em></h2>
+    <p class="ch-note">Sun on red walls. Res Ipsa and Born to Run, shot in the warm earth of the south.</p>
+  </div>
+  <div class="grid-clay">
+    <figure class="rv"><img src="img/imad-headshot-editorial.jpg" alt="Imad in a coat and scarf between terracotta walls" loading="lazy"><figcaption>Res Ipsa · Lahcen Mellal</figcaption></figure>
+    <figure class="rv"><img src="img/imad-athletic-portrait.jpg" alt="Imad seated against a clay wall in a slate athletic top" loading="lazy"><figcaption>Born to Run · Gustav Johansson</figcaption></figure>
+    <figure class="rv"><img src="img/imad-fulllength-athletic.jpg" alt="Imad full length in a brown athletic set by a wooden door" loading="lazy"><figcaption>Born to Run · Gustav Johansson</figcaption></figure>
+    <figure class="rv"><img src="img/imad-outfit-corduroy.jpg" alt="Imad in a navy jacket framed by a clay window" loading="lazy"><figcaption>Res Ipsa · Lahcen Mellal</figcaption></figure>
   </div>
 </section>
 
-<section id="stats">
-  <p class="label caps">Measurements</p>
-  <h2>Comp card</h2>
-  <dl class="stats">
-    <div class="stat"><dt>Height</dt><dd class="tbc">— <small>cm</small></dd></div>
-    <div class="stat"><dt>Chest</dt><dd class="tbc">— <small>cm</small></dd></div>
-    <div class="stat"><dt>Waist</dt><dd class="tbc">— <small>cm</small></dd></div>
-    <div class="stat"><dt>Inseam</dt><dd class="tbc">— <small>cm</small></dd></div>
-    <div class="stat"><dt>Shoes</dt><dd class="tbc">— <small>EU</small></dd></div>
-    <div class="stat"><dt>Suit</dt><dd class="tbc">— <small>EU</small></dd></div>
-    <div class="stat"><dt>Hair</dt><dd>Black <small>box braids</small></dd></div>
-    <div class="stat"><dt>Eyes</dt><dd>Brown</dd></div>
-  </dl>
+<!-- II · SKY -->
+<section class="chapter sky" id="sky">
+  <div class="ch-head rv">
+    <span class="ch-num">II</span>
+    <h2 class="ch-title"><em>Sky</em></h2>
+    <p class="ch-note">Open desert, the Tetouan hills, a campaign by the sea. The same calm under a wider light.</p>
+  </div>
+  <div class="grid-sky">
+    <figure class="rv"><img src="img/imad-fulllength-tailored.jpg" alt="Imad full length in a navy blazer in the desert" loading="lazy"><figcaption>Res Ipsa · Lahcen Mellal</figcaption></figure>
+    <figure class="rv"><img src="img/imad-profile-tetouan.jpg" alt="Imad seated on a zellige bench above Tetouan" loading="lazy"><figcaption>Tetouan</figcaption></figure>
+    <figure class="rv"><img src="img/imad-campaign-tracksuit.jpg" alt="Imad in a light blue tracksuit under an arch by the sea" loading="lazy"><figcaption>Family Huncho × Opium Paris × Jumpman</figcaption></figure>
+  </div>
+  <p class="quote rv">Still, upright, unhurried. A face that holds the frame.</p>
 </section>
 
-
-
-
-<section class="about">
-  <div>
-    <p class="label caps">About</p>
-    <h2>A new face from Morocco.</h2>
-  </div>
-  <div>
-    <p>Imad is a Moroccan model with sharp features, signature box braids and a calm, direct presence on camera. His look moves easily between streetwear, casual commercial and editorial portraiture.</p>
-    <p>Represented by Emporio Models. Open to direct bookings from brands, photographers and stylists.</p>
-    <div class="tags">
-      <span>Editorial</span><span>Commercial</span><span>Streetwear</span><span>Lookbook</span><span>E-commerce</span><span>Runway</span>
+<!-- III · SILHOUETTE -->
+<section class="sil" id="silhouette">
+  <div class="sil-wrap">
+    <figure><img src="img/imad-profile-bw.jpg" alt="Imad in black and white profile silhouette by Tanguy Besnier" loading="lazy"><figcaption>Tanguy Besnier</figcaption></figure>
+    <div class="sil-text rv">
+      <div class="ch-head" style="margin-bottom:30px">
+        <span class="ch-num">III</span>
+        <h2 class="ch-title"><em>Silhouette</em></h2>
+      </div>
+      <p class="ch-note">Strip the color and what stays is the line: the profile, the braids, the posture of a pillar.</p>
+      <p class="ar" aria-hidden="true" style="margin-top:40px">عماد</p>
     </div>
   </div>
 </section>
 
-<div class="booking" id="booking">
-  <section>
-    <p class="label caps">Booking &amp; representation</p>
-    <h2>Let's work together.</h2>
-    <div class="contact">
-      <a href="mailto:booking@example.com"><span>Email</span><span class="tbc">booking@example.com</span></a>
-      <a href="#booking"><span>WhatsApp</span><span class="tbc">+212 — — —</span></a>
-      <a href="https://www.instagram.com/imad.tad/" target="_blank" rel="noopener"><span>Instagram</span><span>@imad.tad</span></a>
-      <div><span>Agency</span><span>Emporio Models</span></div>
-      <div><span>Based in</span><span>Morocco · available to travel</span></div>
+<!-- COMP CARD -->
+<section class="chapter card" id="card">
+  <div class="card-inner">
+    <figure class="card-img rv"><img src="img/imad-headshot-editorial.jpg" alt="Imad, editorial headshot" loading="lazy"></figure>
+    <div class="rv">
+      <p class="caps" style="color:#7a6c60;margin-bottom:18px">Comp card</p>
+      <h2 class="ch-title" style="margin-bottom:34px">The <em>numbers</em>.</h2>
+      <dl class="stats">
+        <div class="stat"><dt>Height</dt><dd class="tbc">— <small>cm</small></dd></div>
+        <div class="stat"><dt>Chest</dt><dd class="tbc">— <small>cm</small></dd></div>
+        <div class="stat"><dt>Waist</dt><dd class="tbc">— <small>cm</small></dd></div>
+        <div class="stat"><dt>Inseam</dt><dd class="tbc">— <small>cm</small></dd></div>
+        <div class="stat"><dt>Shoes</dt><dd class="tbc">— <small>EU</small></dd></div>
+        <div class="stat"><dt>Suit</dt><dd class="tbc">— <small>EU</small></dd></div>
+        <div class="stat"><dt>Hair</dt><dd>Black <small>braids</small></dd></div>
+        <div class="stat"><dt>Eyes</dt><dd>Brown</dd></div>
+      </dl>
+      <p style="margin-top:34px"><button class="btn" type="button" onclick="window.print()">Download comp card <span aria-hidden="true">↓</span></button></p>
     </div>
-  </section>
-</div>
-<footer class="caps">© Imad · Model</footer>
+  </div>
+</section>
 
+<!-- CREDITS -->
+<section class="chapter credits" id="credits">
+  <p class="caps rv" style="color:#a3968a;margin-bottom:30px">Selected credits</p>
+  <div class="credit-list rv">
+    <div><span>Res Ipsa</span><span>Lahcen Mellal</span></div>
+    <div><span>Born to Run</span><span>Gustav Johansson</span></div>
+    <div><span>Family Huncho × Opium Paris × Jumpman</span><span>Campaign</span></div>
+    <div><span>Studio portraits</span><span>Tanguy Besnier</span></div>
+  </div>
+</section>
+
+<!-- BOOKING -->
+<section class="chapter booking" id="booking">
+  <p class="caps rv" style="opacity:.7;margin-bottom:26px">Booking &amp; representation</p>
+  <h2 class="rv">Build the <em>frame</em><br>around him.</h2>
+  <div class="contact rv">
+    <a href="mailto:booking@example.com"><span class="tbc">booking@example.com</span></a>
+    <a href="#booking"><span>WhatsApp </span><span class="tbc">+212 — — —</span></a>
+    <a href="https://www.instagram.com/imad.tad/" target="_blank" rel="noopener">@imad.tad</a>
+  </div>
+  <p class="agency rv">Represented by Emporio Models · Morocco · available to travel</p>
+</section>
+<footer class="caps">© Imad · عماد</footer>
+
+<!-- printable comp card -->
 <div class="print-card" aria-hidden="true">
-  <div class="main"><img src="img/imad-headshot-bw-studio.jpg" alt=""><h3>Imad</h3></div>
+  <div class="main"><img src="img/imad-headshot-bw-studio.jpg" alt=""><h3>Imad<span>عماد</span></h3></div>
   <div class="side"><img src="img/imad-headshot-editorial.jpg" alt=""><img src="img/imad-athletic-portrait.jpg" alt=""></div>
   <div class="info">
     <div class="side-img"><img src="img/imad-fulllength-tailored.jpg" alt=""></div>
     <div>
-      <p>Male model · Morocco · Emporio Models</p>
+      <p>Model · Morocco · Emporio Models</p>
       <dl>
         <div><dt>Height</dt><dd class="tbc">— cm</dd></div>
         <div><dt>Chest</dt><dd class="tbc">— cm</dd></div>
@@ -238,15 +354,22 @@
 </div>
 
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer">
-  <button type="button" id="lb-close">Close</button>
+  <button type="button" class="caps" id="lb-close">Close</button>
   <img id="lb-img" alt="">
+  <p class="caps" id="lb-cap"></p>
 </div>
 
 <script>
-  const lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img');
-  document.querySelectorAll('.gallery figure').forEach(fig=>{
-    const img=fig.querySelector('img');
-    fig.addEventListener('click',()=>{lbImg.src=img.src;lbImg.alt=img.alt;lb.classList.add('open')});
+  // reveal on scroll
+  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+  document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+  // lightbox
+  const lb=document.getElementById('lb'),lbImg=document.getElementById('lb-img'),lbCap=document.getElementById('lb-cap');
+  document.querySelectorAll('section figure').forEach(fig=>{
+    fig.addEventListener('click',()=>{
+      const img=fig.querySelector('img'),cap=fig.querySelector('figcaption');
+      lbImg.src=img.src;lbImg.alt=img.alt;lbCap.textContent=cap?cap.textContent:'';lb.classList.add('open');
+    });
   });
   const close=()=>lb.classList.remove('open');
   lb.addEventListener('click',e=>{if(e.target!==lbImg)close()});
