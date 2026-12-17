@@ -1,3 +1,4 @@
 FROM nginx:alpine
-COPY index.html imad-1.jpg imad-2.jpg imad-3.jpg /usr/share/nginx/html/
+COPY index.html /usr/share/nginx/html/
+COPY img /usr/share/nginx/html/img
 EXPOSE 80
