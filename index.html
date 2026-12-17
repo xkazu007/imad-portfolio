@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Imad · Model · Morocco</title>
-<meta name="description" content="Imad, male model based in Morocco. Digitals, measurements and booking.">
+<meta name="description" content="Imad, male model based in Morocco. Selected work, measurements and booking.">
 <meta property="og:title" content="Imad · Model · Morocco">
-<meta property="og:description" content="Digitals, measurements and booking.">
-<meta property="og:image" content="img/imad-headshot-bw.jpg">
+<meta property="og:description" content="Selected work, measurements and booking.">
+<meta property="og:image" content="img/imad-headshot-bw-studio.jpg">
 <meta property="og:type" content="profile">
 <meta name="theme-color" content="#0e0e0e">
 <style>
@@ -30,7 +30,7 @@
 
   .hero{display:grid;grid-template-columns:1fr;min-height:100svh;background:var(--ink);color:var(--paper)}
   .hero-img{position:relative;height:78svh;min-height:480px;overflow:hidden}
-  .hero-img img{object-position:center 30%;filter:contrast(1.05)}
+  .hero-img img{object-position:center 20%}
   .hero-copy{display:flex;flex-direction:column;justify-content:flex-end;padding:28px 22px 40px}
   .hero-copy .caps{color:#b9b3aa}
   h1{font-family:var(--serif);font-weight:400;font-size:clamp(84px,24vw,230px);line-height:.85;letter-spacing:.02em;margin:10px 0 26px}
@@ -54,6 +54,7 @@
   .tbc{color:#a9a298}
 
   .gallery{display:grid;grid-template-columns:1fr;gap:14px;margin-top:40px}
+  @media(min-width:560px) and (max-width:819px){.work-gallery{grid-template-columns:1fr 1fr}}
   .gallery figure{position:relative;overflow:hidden;background:#ddd;cursor:zoom-in;aspect-ratio:3/4}
   .gallery figure img{transition:transform .6s ease}
   .gallery figure:hover img{transform:scale(1.03)}
@@ -131,11 +132,11 @@
 
 <nav class="caps">
   <a href="#">Imad</a>
-  <div class="links"><a href="#work">Work</a><a href="#digitals">Digitals</a><a href="#stats">Stats</a><a href="#booking">Booking</a></div>
+  <div class="links"><a href="#work">Work</a><a href="#stats">Stats</a><a href="#booking">Booking</a></div>
 </nav>
 
 <header class="hero">
-  <div class="hero-img"><img src="img/imad-headshot-bw.jpg" alt="Imad, black and white headshot in three-quarter profile"></div>
+  <div class="hero-img"><img src="img/imad-headshot-bw-studio.jpg" alt="Imad, black and white studio headshot by Tanguy Besnier"></div>
   <div class="hero-copy">
     <p class="caps">Male model · Morocco</p>
     <h1>Imad</h1>
@@ -150,33 +151,6 @@
     </div>
   </div>
 </header>
-
-<section id="stats">
-  <p class="label caps">Measurements</p>
-  <h2>Comp card</h2>
-  <dl class="stats">
-    <div class="stat"><dt>Height</dt><dd class="tbc">— <small>cm</small></dd></div>
-    <div class="stat"><dt>Chest</dt><dd class="tbc">— <small>cm</small></dd></div>
-    <div class="stat"><dt>Waist</dt><dd class="tbc">— <small>cm</small></dd></div>
-    <div class="stat"><dt>Inseam</dt><dd class="tbc">— <small>cm</small></dd></div>
-    <div class="stat"><dt>Shoes</dt><dd class="tbc">— <small>EU</small></dd></div>
-    <div class="stat"><dt>Suit</dt><dd class="tbc">— <small>EU</small></dd></div>
-    <div class="stat"><dt>Hair</dt><dd>Black <small>box braids</small></dd></div>
-    <div class="stat"><dt>Eyes</dt><dd>Brown</dd></div>
-  </dl>
-</section>
-
-<section id="digitals">
-  <p class="label caps">Digitals · unretouched</p>
-  <h2>Natural light, no edits.</h2>
-  <div class="gallery">
-    <figure><img src="img/imad-profile.jpg" alt="Imad in profile, olive puffer jacket" loading="lazy"><figcaption>01 · Profile</figcaption></figure>
-    <figure><img src="img/imad-face.jpg" alt="Imad, close-up facing the camera" loading="lazy"><figcaption>02 · Front</figcaption></figure>
-    <figure><img src="img/imad-headshot.jpg" alt="Imad, three-quarter headshot" loading="lazy"><figcaption>03 · Three-quarter</figcaption></figure>
-    <figure><img src="img/imad-portrait.jpg" alt="Imad, half body, olive puffer jacket" loading="lazy"><figcaption>04 · Half body</figcaption></figure>
-  </div>
-</section>
-
 
 <section id="work">
   <p class="label caps">Selected work</p>
@@ -193,6 +167,24 @@
     <figure><img src="img/imad-profile-bw.jpg" alt="Imad black and white profile silhouette" loading="lazy"><figcaption>B&amp;W · Tanguy Besnier</figcaption></figure>
   </div>
 </section>
+
+<section id="stats">
+  <p class="label caps">Measurements</p>
+  <h2>Comp card</h2>
+  <dl class="stats">
+    <div class="stat"><dt>Height</dt><dd class="tbc">— <small>cm</small></dd></div>
+    <div class="stat"><dt>Chest</dt><dd class="tbc">— <small>cm</small></dd></div>
+    <div class="stat"><dt>Waist</dt><dd class="tbc">— <small>cm</small></dd></div>
+    <div class="stat"><dt>Inseam</dt><dd class="tbc">— <small>cm</small></dd></div>
+    <div class="stat"><dt>Shoes</dt><dd class="tbc">— <small>EU</small></dd></div>
+    <div class="stat"><dt>Suit</dt><dd class="tbc">— <small>EU</small></dd></div>
+    <div class="stat"><dt>Hair</dt><dd>Black <small>box braids</small></dd></div>
+    <div class="stat"><dt>Eyes</dt><dd>Brown</dd></div>
+  </dl>
+</section>
+
+
+
 
 <section class="about">
   <div>
@@ -224,12 +216,12 @@
 <footer class="caps">© Imad · Model</footer>
 
 <div class="print-card" aria-hidden="true">
-  <div class="main"><img src="img/imad-headshot-bw.jpg" alt=""><h3>Imad</h3></div>
-  <div class="side"><img src="img/imad-face.jpg" alt=""><img src="img/imad-profile.jpg" alt=""></div>
+  <div class="main"><img src="img/imad-headshot-bw-studio.jpg" alt=""><h3>Imad</h3></div>
+  <div class="side"><img src="img/imad-headshot-editorial.jpg" alt=""><img src="img/imad-athletic-portrait.jpg" alt=""></div>
   <div class="info">
-    <div class="side-img"><img src="img/imad-portrait.jpg" alt=""></div>
+    <div class="side-img"><img src="img/imad-fulllength-tailored.jpg" alt=""></div>
     <div>
-      <p>Male model · Morocco</p>
+      <p>Male model · Morocco · Emporio Models</p>
       <dl>
         <div><dt>Height</dt><dd class="tbc">— cm</dd></div>
         <div><dt>Chest</dt><dd class="tbc">— cm</dd></div>
