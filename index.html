@@ -60,6 +60,8 @@
   .gallery figcaption{position:absolute;left:12px;bottom:12px;color:#fff;font-size:10px;letter-spacing:.28em;
        text-transform:uppercase;text-shadow:0 1px 8px rgba(0,0,0,.5)}
 
+  .work-gallery figure{aspect-ratio:3/4}
+  @media(min-width:820px){.work-gallery{grid-template-columns:repeat(3,1fr)}.work-gallery figure:nth-child(n){grid-column:auto;aspect-ratio:3/4}}
   .about{display:grid;gap:30px}
   .about p{font-size:18px;line-height:1.7;color:#2a2724;max-width:56ch}
   .about p + p{margin-top:18px}
@@ -129,7 +131,7 @@
 
 <nav class="caps">
   <a href="#">Imad</a>
-  <div class="links"><a href="#digitals">Digitals</a><a href="#stats">Stats</a><a href="#booking">Booking</a></div>
+  <div class="links"><a href="#work">Work</a><a href="#digitals">Digitals</a><a href="#stats">Stats</a><a href="#booking">Booking</a></div>
 </nav>
 
 <header class="hero">
@@ -175,6 +177,23 @@
   </div>
 </section>
 
+
+<section id="work">
+  <p class="label caps">Selected work</p>
+  <h2>Editorial &amp; campaign.</h2>
+  <div class="gallery work-gallery">
+    <figure><img src="img/imad-fulllength-tailored.jpg" alt="Imad full length in a navy blazer in the desert" loading="lazy"><figcaption>Res Ipsa · Lahcen Mellal</figcaption></figure>
+    <figure><img src="img/imad-headshot-editorial.jpg" alt="Imad headshot in a coat and scarf" loading="lazy"><figcaption>Res Ipsa · Lahcen Mellal</figcaption></figure>
+    <figure><img src="img/imad-headshot-bw-studio.jpg" alt="Imad black and white studio headshot" loading="lazy"><figcaption>B&amp;W · Tanguy Besnier</figcaption></figure>
+    <figure><img src="img/imad-fulllength-athletic.jpg" alt="Imad full length in a brown athletic set" loading="lazy"><figcaption>Born to Run · Gustav Johansson</figcaption></figure>
+    <figure><img src="img/imad-athletic-portrait.jpg" alt="Imad half body in a slate athletic top" loading="lazy"><figcaption>Born to Run · Gustav Johansson</figcaption></figure>
+    <figure><img src="img/imad-campaign-tracksuit.jpg" alt="Imad in a light blue tracksuit campaign look" loading="lazy"><figcaption>Family Huncho × Opium Paris × Jumpman</figcaption></figure>
+    <figure><img src="img/imad-outfit-corduroy.jpg" alt="Imad in a navy corduroy jacket" loading="lazy"><figcaption>Res Ipsa · Lahcen Mellal</figcaption></figure>
+    <figure><img src="img/imad-profile-tetouan.jpg" alt="Imad seated in profile in Tetouan" loading="lazy"><figcaption>Tetouan</figcaption></figure>
+    <figure><img src="img/imad-profile-bw.jpg" alt="Imad black and white profile silhouette" loading="lazy"><figcaption>B&amp;W · Tanguy Besnier</figcaption></figure>
+  </div>
+</section>
+
 <section class="about">
   <div>
     <p class="label caps">About</p>
@@ -182,7 +201,7 @@
   </div>
   <div>
     <p>Imad is a Moroccan model with sharp features, signature box braids and a calm, direct presence on camera. His look moves easily between streetwear, casual commercial and editorial portraiture.</p>
-    <p>Open to agency representation and to direct bookings from brands, photographers and stylists.</p>
+    <p>Represented by Emporio Models. Open to direct bookings from brands, photographers and stylists.</p>
     <div class="tags">
       <span>Editorial</span><span>Commercial</span><span>Streetwear</span><span>Lookbook</span><span>E-commerce</span><span>Runway</span>
     </div>
@@ -197,6 +216,7 @@
       <a href="mailto:booking@example.com"><span>Email</span><span class="tbc">booking@example.com</span></a>
       <a href="#booking"><span>WhatsApp</span><span class="tbc">+212 — — —</span></a>
       <a href="https://www.instagram.com/imad.tad/" target="_blank" rel="noopener"><span>Instagram</span><span>@imad.tad</span></a>
+      <div><span>Agency</span><span>Emporio Models</span></div>
       <div><span>Based in</span><span>Morocco · available to travel</span></div>
     </div>
   </section>
