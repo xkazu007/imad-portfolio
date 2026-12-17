@@ -104,7 +104,8 @@
   .grid-sky{display:grid;grid-template-columns:1fr;gap:28px}
   .grid-sky figure{aspect-ratio:3/4}
   .grid-sky figure.lead{aspect-ratio:auto;overflow:visible}
-  .grid-sky figure.lead img{aspect-ratio:4/5}
+  .grid-sky figure.lead img{aspect-ratio:4/5;height:auto}
+  .grid-sky figure.lead:hover img{transform:none}
   .grid-sky figure.lead figcaption{position:static;margin-top:12px;color:var(--sky-deep);text-shadow:none;font-size:15px;font-weight:600}
   @media(min-width:900px){
     .grid-sky{grid-template-columns:1.6fr 1fr;gap:22px;align-items:end}
@@ -201,7 +202,7 @@
 <!-- SKY -->
 <section class="chapter sky" id="sky">
   <div class="grid-sky">
-    <figure class="lead"><img src="img/imad-campaign-tracksuit.jpg" alt="Imad in a light blue tracksuit under an arch by the sea" loading="lazy"><figcaption>Family Huncho × Opium Paris × Jumpman, campaign</figcaption></figure>
+    <figure class="lead"><img src="img/imad-campaign-tracksuit.jpg" alt="Imad in a light blue tracksuit under an arch by the sea" loading="lazy"><figcaption>Family Huncho × Opium Paris × Jumpman</figcaption></figure>
     <figure><img src="img/imad-profile-tetouan.jpg" alt="Imad seated on a zellige bench above Tetouan" loading="lazy"><figcaption>Tetouan</figcaption></figure>
   </div>
 </section>
