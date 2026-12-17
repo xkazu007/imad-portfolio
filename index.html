@@ -87,49 +87,45 @@
   .ch-note{flex-basis:100%;max-width:52ch;font-size:15px;font-weight:500;line-height:1.6}
   .rule{position:absolute;top:0;bottom:0;width:1px;background:currentColor;opacity:.18}
 
-  figure{position:relative;overflow:hidden;cursor:zoom-in}
-  figure img{transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
-  figure:hover img{transform:scale(1.035)}
-  figcaption{position:absolute;left:14px;bottom:12px;right:14px;color:#fff;font-size:12px;font-weight:500;letter-spacing:0;
-       text-shadow:0 1px 10px rgba(0,0,0,.55)}
+  figure{position:relative;cursor:zoom-in}
+  figure img{height:auto}
+  figcaption{margin-top:10px;font-size:13px;font-weight:500;letter-spacing:0;opacity:.85}
 
   /* opening */
   .open{background:var(--ink);padding-top:0}
-  .grid-open{display:grid;grid-template-columns:1fr;gap:16px}
-  .grid-open figure{aspect-ratio:2/3}
+  .grid-open{display:grid;grid-template-columns:1fr;gap:36px}
+  .grid-open figure img{aspect-ratio:2/3}
   @media(min-width:900px){.grid-open{grid-template-columns:1fr 1fr;gap:22px}}
 
   /* sky */
   .sky{background:linear-gradient(180deg,var(--sky) 0%,#cfe2ee 55%,var(--sand) 100%);color:var(--sky-deep)}
-  .grid-sky{display:grid;grid-template-columns:1fr;gap:28px}
-  .grid-sky figure{aspect-ratio:3/4}
-  .grid-sky figure.lead{aspect-ratio:auto;overflow:visible}
-  .grid-sky figure.lead img{aspect-ratio:4/5;height:auto}
-  .grid-sky figure.lead:hover img{transform:none}
-  .grid-sky figure.lead figcaption{position:static;margin-top:12px;color:var(--sky-deep);text-shadow:none;font-size:15px;font-weight:600}
+  .grid-sky{display:grid;grid-template-columns:1fr;gap:36px}
+  .grid-sky figure img{aspect-ratio:3/4}
+  .grid-sky figure.lead img{aspect-ratio:4/5}
+  .grid-sky figure.lead figcaption{font-size:15px;font-weight:600;opacity:1}
   @media(min-width:900px){
     .grid-sky{grid-template-columns:1.6fr 1fr;gap:22px;align-items:end}
     .grid-sky figure:not(.lead){margin-bottom:120px}
   }
 
-  /* clay */
+  /* clay: three staggered columns, never overlapping */
   .clay{background:var(--clay);color:var(--sand)}
-  .grid-clay{display:grid;grid-template-columns:1fr;gap:16px}
-  .grid-clay figure{aspect-ratio:3/4}
+  .grid-clay{display:grid;grid-template-columns:1fr;gap:36px}
+  .grid-clay figure img{aspect-ratio:3/4}
   @media(min-width:900px){
-    .grid-clay{grid-template-columns:repeat(12,1fr);gap:22px;align-items:start}
-    .grid-clay figure:nth-child(1){grid-column:1/6;aspect-ratio:3/4.2}
-    .grid-clay figure:nth-child(2){grid-column:7/13;margin-top:140px;aspect-ratio:4/5}
-    .grid-clay figure:nth-child(3){grid-column:3/8;margin-top:-40px;aspect-ratio:3/4}
+    .grid-clay{grid-template-columns:repeat(3,1fr);gap:clamp(22px,3vw,48px);align-items:start}
+    .grid-clay figure:nth-child(1) img{aspect-ratio:3/4.2}
+    .grid-clay figure:nth-child(2){margin-top:clamp(80px,10vw,160px)}
+    .grid-clay figure:nth-child(2) img{aspect-ratio:4/5}
+    .grid-clay figure:nth-child(3){margin-top:clamp(30px,4vw,60px)}
   }
 
-  /* silhouette */
   /* starts as the whole photo, grows to fill the screen as you scroll */
   .sil{background:#000;color:var(--bone);padding:0;height:240svh;position:relative}
   .sil-stage{position:sticky;top:0;height:100svh;overflow:hidden;display:flex;align-items:center;justify-content:center}
   .sil-stage figure{width:min(86vw,64svh);aspect-ratio:4/5;transform-origin:50% 40%;will-change:transform}
-  .sil-stage figure img{filter:contrast(1.1)}
-  .sil-stage figure:hover img{transform:none}
+  .sil-stage figure{overflow:hidden}
+  .sil-stage figure img{height:100%;filter:contrast(1.1)}
   .sil-stage figcaption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   .sil-cap{position:absolute;left:var(--pad);bottom:18px;font-size:12px;font-weight:500;color:#a3968a}
   @media (prefers-reduced-motion:reduce){
@@ -140,7 +136,8 @@
   /* ---------- comp card ---------- */
   .card{background:var(--sand);color:var(--ink)}
   .card-inner{display:grid;grid-template-columns:1fr;gap:clamp(30px,5vw,70px);align-items:center}
-  .card-img{aspect-ratio:2/3;max-height:80svh}
+  .card-img{aspect-ratio:2/3;max-height:80svh;overflow:hidden}
+  .card-img img{height:100%}
   .stats{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink)}
   .stat{padding:18px 14px 16px 0;border-bottom:1px solid var(--ink)}
   .stat dt{font-size:12px;font-weight:500;color:#7a6c60;margin-bottom:6px}
